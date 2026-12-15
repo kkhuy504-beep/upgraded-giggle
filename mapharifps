@@ -1,0 +1,27 @@
+src/main/resources/fabric.mod.json
+{
+  "schemaVersion": 1,
+  "id": "maphari",
+  "version": "${version}",
+  "name": "Maphari FPS",
+  "description": "Mod tang FPS cho thiet bi di dong (Zalith Launcher + VirGLRenderer): entity culling, blockentity culling, gioi han hat, giam tan suat AI, tu chon cau hinh theo RAM.",
+  "authors": [
+    "Maphari"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "com.maphari.fps.MaphariFPS"
+    ]
+  },
+  "mixins": [
+    "maphari.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
